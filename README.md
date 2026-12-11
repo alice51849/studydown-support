@@ -81,3 +81,6 @@ publication, bind the policy to the final Release candidate and verify its
 frameworks, entitlements, privacy manifest, and runtime data flows. In particular,
 DEBUG-only motion trails must not ship. After a separately authorized deployment,
 read back the live localized URLs; a local lint pass does not prove their content.
+
+## 重產前必補回（2026-12-12）
+`scripts/generate_site.py` 的舊版型頁（en-US、en-GB、en-AU、en-CA、or-IN 的 index.html／support.html）頁首的本款商店連結行（`<p class="own-store-links">…`，追蹤碼 `sup_studydown_own`）是手補的，產生器沒有。重跑產生器前先把這一行併進版型，否則這幾頁會回到沒有下載連結。
